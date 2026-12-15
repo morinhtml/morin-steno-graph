@@ -1,0 +1,6 @@
+{
+  "name": "StenoLab",
+  "description": "Aplikasi steganografi sederhana untuk menyisipkan dan mengekstrak pesan teks rahasia ke dalam gambar, audio WAV, dan teks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
